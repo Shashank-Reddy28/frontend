@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Task Manager</h1>
+
+  <!-- Auth Section -->
+
+  <div class="card">
+    <h2>Register</h2>
+    <input type="email" id="regEmail" placeholder="Email">
+    <input type="password" id="regPass" placeholder="Password">
+    <button onclick="register()">Register</button>
+  </div>
+
+  <div class="card">
+    <h2>Login</h2>
+    <input type="email" id="logEmail" placeholder="Email">
+    <input type="password" id="logPass" placeholder="Password">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Task Section -->
+
+  <div class="card">
+    <h2>Add Task</h2>
+    <input type="text" id="taskName" placeholder="Task name">
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <!-- Task List -->
+
+  <div class="card">
+    <h2>Your Tasks</h2>
+    <button onclick="getTasks()">Load Tasks</button>
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
